@@ -1,0 +1,98 @@
+# MetaTrader 5 - DashboardEA Project .gitignore
+# Only track project-specific files, ignore all MetaTrader runtime and system files
+
+# ============================================================================
+# IGNORE EVERYTHING BY DEFAULT
+# ============================================================================
+*
+
+# ============================================================================
+# EXCEPTION: Project Documentation Files (Root Level)
+# ============================================================================
+!.gitignore
+!QWEN.md
+!PROJECT_SUMMARY.md
+!README.md
+
+# ============================================================================
+# EXCEPTION: MQL5 Directory Structure
+# ============================================================================
+!MQL5/
+!MQL5/Experts/
+!MQL5/Include/
+!MQL5/Files/
+
+# ============================================================================
+# EXCEPTION: Project-Specific Expert Advisor
+# ============================================================================
+!MQL5/Experts/DashboardEA.mq5
+
+# ============================================================================
+# EXCEPTION: Custom TradingSlots Include Files
+# ============================================================================
+!MQL5/Include/TradingSlots/
+!MQL5/Include/TradingSlots/CTraderSlot.mqh
+!MQL5/Include/TradingSlots/DashboardConfig.mqh
+!MQL5/Include/TradingSlots/TradeHelper.mqh
+!MQL5/Include/TradingSlots/Enums.mqh
+!MQL5/Include/TradingSlots/README.md
+!MQL5/Include/TradingSlots/FIXES_APPLIED.md
+
+# ============================================================================
+# EXCEPTION: Configuration Files
+# ============================================================================
+!MQL5/Files/DashboardEA_Config.txt
+
+# ============================================================================
+# EXCEPTION: Scripts (if any project-specific test scripts)
+# ============================================================================
+!MQL5/Scripts/
+!MQL5/Scripts/TestConfigReading.mq5
+
+# ============================================================================
+# EXPLICITLY IGNORE: MetaTrader Binary Files
+# ============================================================================
+*.exe
+*.ex5
+*.ex4
+*.dll
+
+# ============================================================================
+# EXPLICITLY IGNORE: MetaTrader Runtime Data
+# ============================================================================
+Bases/
+Tester/
+config/
+logs/
+profiles/
+Sounds/
+
+# ============================================================================
+# EXPLICITLY IGNORE: MQL5 Generated/Runtime Files
+# ============================================================================
+MQL5/Logs/
+MQL5/Files/*.dat
+MQL5/Experts/*.ex5
+MQL5/Include/**/*.ex5
+
+# ============================================================================
+# EXPLICITLY IGNORE: System Files
+# ============================================================================
+.DS_Store
+.qwen/
+*.log
+
+# ============================================================================
+# EXPLICITLY IGNORE: IDE/Editor Files
+# ============================================================================
+.vscode/
+*.ini
+*.dat
+
+# ============================================================================
+# Notes:
+# - This .gitignore uses a whitelist approach (ignore all, then allow specific)
+# - Only DashboardEA project files are tracked
+# - All MetaTrader 5 system files, binaries, and runtime data are ignored
+# - Standard library files from MetaQuotes are ignored
+# ============================================================================
